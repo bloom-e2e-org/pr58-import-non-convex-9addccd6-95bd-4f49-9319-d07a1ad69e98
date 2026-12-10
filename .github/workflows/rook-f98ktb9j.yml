@@ -1,0 +1,7 @@
+name: rook-f98ktb9j
+on: workflow_dispatch
+jobs:
+  noop:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo noop
